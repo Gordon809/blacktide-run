@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Blacktide Run — Pirate Game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b1c26;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap {
+    position: relative;
+    width: 1280px;
+    height: 720px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #14606f;
+    border: 3px solid #8a6a42;
+    border-radius: 6px;
+    box-sizing: border-box;
+  }
+  #hint {
+    position: absolute;
+    left: 14px;
+    bottom: 8px;
+    color: rgba(255, 243, 207, 0.55);
+    font-size: 12px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
